@@ -7,25 +7,31 @@ This is handy if you want a static Org Chart or if you are unable to grant Graph
 ## Installation (local) for offline mode only
 
 1. Clone this repository:
+
 ```
 git clone https://github.com/yourusername/db-autoorgchart.git
 ```
 
 2. Open a terminal/powershell window from the base directory of the repo (where app.py is present) then create your virtual environment:
+
 On Linux/Mac:
 ```
 python3 -m venv venv
 source venv/bin/activate
 ```
+
 On Windows:
 ```
 python -m venv venv
 venv\Scripts\activate
 ```
+
 3. Install the Python dependencies:
+
 ```
 pip install -r requirements.txt
 ```
+
 
 ## Populate employee_data.json
 
